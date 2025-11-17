@@ -14,7 +14,7 @@ If you choose to send an archive, remember to delete the `node_modules` before c
 Finally, set the times it takes you to finish this test below &#8595;.
 
 Estimated time: ~1h\
-Time to complete: _<insert_yours_here>_
+Time to complete: _1h30_
 
 > A minimum of UI/UX design effort will be appreciated, but don't spend too much time on it.
 > You're allowed to use external libraries like [Angular Material](https://v16.material.angular.io/) if you're familiar with them.
@@ -67,7 +67,7 @@ You'll improve each of these projects according to the requirements listed below
 - [x] The home page should display a welcome message.
 - [x] The user page should display a list of users retrieved by calling the server.
       When a row is clicked, all the user information must be displayed below the list.
-- [ ] The user list and the user information must be in separate components.
+- [x] The user list and the user information must be in separate components.
 
 ## Report an issue?
 
