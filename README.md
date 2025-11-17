@@ -65,7 +65,7 @@ You'll improve each of these projects according to the requirements listed below
 - [x] Create a top-navbar allowing to navigate between two pages: home and user.
 - [x] The home page should be displayed by default.
 - [x] The home page should display a welcome message.
-- [ ] The user page should display a list of users retrieved by calling the server.
+- [x] The user page should display a list of users retrieved by calling the server.
       When a row is clicked, all the user information must be displayed below the list.
 - [ ] The user list and the user information must be in separate components.
 

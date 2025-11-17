@@ -1,1 +1,29 @@
-<p>users works!</p>
+<h2>Users</h2>
+
+<table border="1" cellpadding="5" cellspacing="0" style="width: 100%; margin-bottom: 1rem;">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>First Name</th>
+      <th>Last Name</th>
+      <th>Email</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let user of users" (click)="selectUser(user)" style="cursor: pointer;">
+      <td>{{ user.id }}</td>
+      <td>{{ user.firstname }}</td>
+      <td>{{ user.lastname }}</td>
+      <td>{{ user.email }}</td>
+    </tr>
+  </tbody>
+</table>
+
+<div *ngIf="selectedUser as user" style="border: 1px solid #ccc; padding: 1rem;">
+  <h3>Details for {{ user.firstname }} {{ user.lastname }}</h3>
+  <p><strong>Gender:</strong> {{ user.gender }}</p>
+  <p><strong>Email:</strong> {{ user.email }}</p>
+  <p><strong>Phone:</strong> {{ user.phone }}</p>
+  <p><strong>Cell:</strong> {{ user.cell }}</p>
+  <p><strong>Address:</strong> {{ user.address.street }}, {{ user.address.city }}, {{ user.address.country }}</p>
+</div>
