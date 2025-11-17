@@ -58,7 +58,7 @@ You'll improve each of these projects according to the requirements listed below
 
 #### Server
 
-- [ ] Implement a route to retrieve a list of users.
+- [x] Implement a route to retrieve a list of users.
 
 #### Client
 
